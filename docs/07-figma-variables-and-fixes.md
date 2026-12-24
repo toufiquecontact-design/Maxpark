@@ -86,7 +86,13 @@
   - `text/primary` (`#1C1B1F`/`#2C2C2C`): `401` · `bg/surface` (`#FFFFFF`): `159` · `text/secondary` (`#4B5563`): `42` · `bg/canvas` (`#F6F6F6`): `7`
 - **Accent discovery inside primary flows (`00`–`07`):** `#9f9df3` = `0`, `#f12323` = `0`, **`#ff6b00` = `28`** (meaning the active Residential screens already align visually with `#FF6B00` orange — ready for Toufique to decide whether Residential should share `#FF6B00` or stay `#6E56CF` indigo).
 
-## 7. Remaining Cleanup (Optional Next Pass)
+## 7. Visual QA Fixes Applied — `WEB · 01.01 · Dashboard · Overview` (`469:3336`) ✅
 
-- Fix the 4 visual QA bugs on `WEB · 01.01 · Dashboard · Overview` (`Block Barri Gate` typo, donut/legend math mismatch, `Ottawa, Canada` vs `₹`, `Filling Fast` overlap).
+- **Typo fixed:** `469:3441` `"Block Barri Gate"` → **`"Block Barrier Gate"`**.
+- **Currency consistency fixed:** `469:3346`, `469:3354`, `469:3362`, `469:3370` `"₹ 110.66"` → **`"CA$ 110.66"`** (matching `Ottawa, Canada`).
+- **Math reconciled to `1,020` Total Slots:** `Available` (`469:3472`) → **`220`** (matches floor map), `Occupied` (`469:3477`) → **`700`**, `Car Parked` (`469:3925`) → **`700`** (`220 + 700 + 80 + 20 = 1,020`).
+- **Overlap fixed:** Nudged `469:3897` (`Tooltip / Filling Fast`) up `14px` (`y: 53 → 39`) so it clears the `Ground Floor` tab border cleanly. Visually verified.
+
+## 8. Remaining Optional Hygiene
+
 - Delete empty `11764:50458` (`Page 103`), split Brand/Print/Hardware pages into a second Figma file, and retire legacy variable collections (`Focus GP - 1`, `Startup Pitch`, 41-var AI-prompt collection) after checking references.
