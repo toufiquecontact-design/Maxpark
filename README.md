@@ -2,7 +2,7 @@
 
 A Git-ready, Design-Director-grade documentation repository for **MaxPark (App + Web)** covering Figma file reorganization, 3-tier design system tokens, user flows, research & competitor analysis templates, and **Design System Case Study Playbook** documentation — compatible with both **Antigravity** and **Claude Code** (`CLAUDE.md`).
 
-> **Important Honesty Note:** Direct Figma MCP inspection of `MaxPark-App-Web` (`JcqzVKc2KyfPIyZkEkogNK`) was blocked by account access (`toufique.contact@gmail.com`). All templates here are structured blueprints ready to be filled with real, verified counts, screenshots, and findings — **never fabricated metrics**.
+> **Live Figma Audit Completed (2026-12-24):** Inspected **`MaxPark-App_Web---Partial-file-saved-24-12-2026`** (`BTSDiMUyeNvDvPndw8l4pZ`, **102 top-level pages**) via Figma MCP. See [docs/06-figma-live-audit.md](./docs/06-figma-live-audit.md) for the exact verified platforms, node IDs, naming/empty-page findings, and cleanup order.
 
 ---
 
@@ -18,7 +18,8 @@ maxpark/
 │   ├── 02-design-system-spec.md               # 3-tier tokens, semantic parking statuses, components
 │   ├── 03-user-flows-and-edge-cases.md        # Driver App & Operator Web swimlanes + edge states
 │   ├── 04-research-and-competitor-analysis.md # Research framing, competitor matrix, teardown format
-│   └── 05-governance-and-handoff.md           # Handoff checklist, review cadence, versioning
+│   ├── 05-governance-and-handoff.md           # Handoff checklist, review cadence, versioning
+│   └── 06-figma-live-audit.md                 # Verified live audit of BTSDiMUyeNvDvPndw8l4pZ (102 pages)
 ├── case-study/
 │   ├── 00-playbook-reference.md               # Complete Markdown port of the Case Study Playbook (Part 3)
 │   ├── maxpark-case-study.md                  # MaxPark draft mapped to Type C (borrowing Type F)

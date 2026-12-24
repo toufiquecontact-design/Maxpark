@@ -20,7 +20,7 @@
 
 | Project | Role | Scope | Timeline | Tools |
 | --- | --- | --- | --- | --- |
-| MaxPark (App + Web) | `[VERIFY: Lead / Senior Product Designer]` | Tokens, core + parking components, Driver & Operator flows | `[VERIFY: Exact dates — resolve 2022–2023 vs 2024–Present]` | Figma, Variables, Prototype |
+| MaxPark (Commercial, Admin, Consumer, Residential Web/Mobile, Marketing & Hardware) | `[VERIFY: Lead / Senior Product Designer]` | Tokens, components, 6 digital surfaces + boom barrier/print collateral | `[VERIFY: Exact dates — resolve 2022–2023 vs 2024–Present]` | Figma, Variables, Prototype |
 
 - **Problem:** Drivers and lot operators had to interpret inconsistent availability, booking, and gate-hardware states across mobile and web surfaces.
 - **System:** One semantic status model, one `StatusBadge` component (icon + label + color), and offline-safe gate pass tokens across App and Web.

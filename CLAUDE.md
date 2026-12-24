@@ -6,10 +6,10 @@ This file gives Claude (and any AI assistant) complete context and strict operat
 
 ## 1. Project Context
 
-- **Product:** **MaxPark** — multi-surface smart parking ecosystem (**Driver Mobile App** + **Operator Web Portal** + **Gate/ANPR Hardware** touchpoints).
+- **Product:** **MaxPark** — multi-surface smart parking ecosystem covering **Commercial Dashboard (Web)**, **Admin Panel (Web)**, **Consumer Mobile App**, **Residential Solution (Web + Mobile)**, **Marketing Website**, plus **Boom Barrier / Sticker / ID / Sales Collateral**.
 - **Owner:** Toufique Alam (Product Designer / Senior Product Designer portfolio).
-- **Reference Figma File:** `https://www.figma.com/design/JcqzVKc2KyfPIyZkEkogNK/MaxPark-App-Web?node-id=1-4`
-  - *Access status:* Not yet readable by MCP via `toufique.contact@gmail.com`. Do **not** invent current Figma page names, node IDs, or layer counts until the file is shared or inspected directly.
+- **Verified Reference Figma File:** `https://www.figma.com/design/BTSDiMUyeNvDvPndw8l4pZ/MaxPark-App_Web---Partial-file-saved-24-12-2026?node-id=0-1`
+  - *Live Audit Status:* Inspected via Figma MCP on 2026-12-24 (**102 top-level pages**). See `docs/06-figma-live-audit.md` for verified node IDs, counts, empty pages, and cleanup plan. (Earlier link `JcqzVKc2KyfPIyZkEkogNK` returned an access error.)
 - **Goals of This Repo:**
   1. Organize `MaxPark-App-Web` in Figma to a Design-Director standard (pages, variables, naming, flows, research, competitor analysis, handoff).
   2. Standardize **all portfolio case studies** (MaxPark, SocioSports, Medispa, CloudZenia, Clinic Pix, BoostInOrbit) using the **Design System Case Study Playbook** (Interface Anatomy · Part 3, Molades, Dec 2026).
