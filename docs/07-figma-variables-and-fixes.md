@@ -75,7 +75,18 @@
   - `action/primary/bg` (`#F12323`): `1,386` · `bg/surface` (`#FFFFFF`): `429` · `status/available/bg` (`#B4EBD4`): `322` · `text/primary` (`#2C2C2C`): `292` · `status/filling/bg` (`#FEDB99`): `42` · `status/available/fg` (`#01BA6E`/`#04875B`): `30` · `status/filling/fg` (`#FEA500`): `25`
 - **Flagged for review:** `469:4754` stray `17×16` `menu-expanded 3`, `262:3228` loose `Reservations` label, and `262:4555` (`Quick Note`) height `1036px` (`+12px` vs `1024px`).
 
-## 6. Remaining Pages (Next Pass)
+## 6. Page-by-Page Pass #3 — `10936:3335` (`Residential Solution Mobile App`) ✅
 
-- **`10936:3335`** — Residential Solution Mobile App (`20,647` nodes — set `Residential` mode `#6E56CF`, rename AI-prompt frames, bind fills)
+- **Renamed (`23` frames, sections & component sets):**
+  - Replaced all **5 raw AI-prompt frame names** (`10936:4896`, `10936:6452`, `10936:5757`, `10936:3635`, `10936:8032`) with `RES · [Flow#].[Screen#]` names (`Entry Exit Logs`, `Barricade Control`, `Visitor Entry Form`).
+  - Standardized **11 sections** (`00 · Login Flow` through `07 · Complete Flow (Master)`, `99 · Duplicate Flow (Review to Archive)`, `STORE · Residential Screenshots (8–12)`, `STORE · Mobile App Screenshots (8–12)`).
+  - Renamed component sets (`RES · Modal / Dialogue Box`, `RES · Bottom Nav Bar`) & `5` standalone screens (`RES · 08.01`–`08.05`).
+- **Explicit `Residential` Brand Mode set on all `8` primary flow sections (`00`–`07`).**
+- **`609` live node fills bound to `02 · Semantic (Multi-Brand)`** (zero visual regression verified via screenshot of `11171:8844`):
+  - `text/primary` (`#1C1B1F`/`#2C2C2C`): `401` · `bg/surface` (`#FFFFFF`): `159` · `text/secondary` (`#4B5563`): `42` · `bg/canvas` (`#F6F6F6`): `7`
+- **Accent discovery inside primary flows (`00`–`07`):** `#9f9df3` = `0`, `#f12323` = `0`, **`#ff6b00` = `28`** (meaning the active Residential screens already align visually with `#FF6B00` orange — ready for Toufique to decide whether Residential should share `#FF6B00` or stay `#6E56CF` indigo).
+
+## 7. Remaining Cleanup (Optional Next Pass)
+
+- Fix the 4 visual QA bugs on `WEB · 01.01 · Dashboard · Overview` (`Block Barri Gate` typo, donut/legend math mismatch, `Ottawa, Canada` vs `₹`, `Filling Fast` overlap).
 - Delete empty `11764:50458` (`Page 103`), split Brand/Print/Hardware pages into a second Figma file, and retire legacy variable collections (`Focus GP - 1`, `Startup Pitch`, 41-var AI-prompt collection) after checking references.
