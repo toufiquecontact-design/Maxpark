@@ -64,8 +64,18 @@
   - `11850:12395` (`Sandbox · Android Compact`): `792px` (`-8px` shorter than `800px`)
   - `11820:5736` (`Home · Extended Scroll`): `1965px` tall scroll canvas
 
-## 5. Remaining Pages (Next Passes)
+## 5. Page-by-Page Pass #2 — `1:3` (`Commercial Dashboard Final`) ✅
 
-- **`1:3`** — Commercial Dashboard Final (`4,872` nodes — set `Commercial` mode `#F12323` & bind fills)
+- **Renamed (`20` sections, screens & loose frames):**
+  - Sections: `00 · Login Flow`, `01 · Navigation Bar Flow`, `02 · Dashboard & Barrier Gate Flow`
+  - Screens: `WEB · 00.01 · Login · Default`, `WEB · 00.02 · Sign Up · Default`, `WEB · 00.03 · OTP Verification · Default`, `WEB · 01.01 · Dashboard · Overview`, `WEB · 01.02 · Dashboard · Car Details Drawer`, `WEB · 01.03 · Statistics · Default`, `WEB · 01.04 · Profile · Default`, `WEB · 02.01 · Alerts · Default`, `WEB · 02.02 · Notifications · Default`, `WEB · 02.03 · Search · Default`, `WEB · 02.04 · Parking View · Expanded`, `WEB · 02.05 · Quick Note · Keyboard Overlay`, `WEB · 02.06 · Settings · Default`, `WEB · 03.01 · Barrier Gate Access · State A`, `WEB · 03.02 · Barrier Gate Access · State B` *(fixed `Barri Gate` typo & duplicates)*
+  - Loose frames renamed: `262:3182` → `UI · Loose Header Group`, `262:6385` → `UI · Loose Side Instance`
+- **Explicit `Commercial` Brand Mode set on all `15` full `1440px` desktop screens.**
+- **`2,526` live node fills bound to `02 · Semantic (Multi-Brand)`:**
+  - `action/primary/bg` (`#F12323`): `1,386` · `bg/surface` (`#FFFFFF`): `429` · `status/available/bg` (`#B4EBD4`): `322` · `text/primary` (`#2C2C2C`): `292` · `status/filling/bg` (`#FEDB99`): `42` · `status/available/fg` (`#01BA6E`/`#04875B`): `30` · `status/filling/fg` (`#FEA500`): `25`
+- **Flagged for review:** `469:4754` stray `17×16` `menu-expanded 3`, `262:3228` loose `Reservations` label, and `262:4555` (`Quick Note`) height `1036px` (`+12px` vs `1024px`).
+
+## 6. Remaining Pages (Next Pass)
+
 - **`10936:3335`** — Residential Solution Mobile App (`20,647` nodes — set `Residential` mode `#6E56CF`, rename AI-prompt frames, bind fills)
 - Delete empty `11764:50458` (`Page 103`), split Brand/Print/Hardware pages into a second Figma file, and retire legacy variable collections (`Focus GP - 1`, `Startup Pitch`, 41-var AI-prompt collection) after checking references.
