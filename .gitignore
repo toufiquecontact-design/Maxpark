@@ -1,0 +1,24 @@
+# Operating System & Editor
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# Environment & Secrets
+.env
+.env.*
+!.env.example
+
+# Dependencies & Build Artifacts (if tooling is added later)
+node_modules/
+dist/
+build/
+.next/
+out/
+
+# Local Exports / Temp Files
+*.tmp
+*.log
+tmp/
+exports/raw/
