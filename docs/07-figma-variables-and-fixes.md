@@ -40,9 +40,32 @@
 
 ---
 
-## 4. Remaining Screen-by-Screen Manual / Phased Work (Not Bulk-Overwritten Safely)
+## 4. Page-by-Page Pass #1 — `1416:1381` (`Consumer MaxPark Mobile 2025`) ✅
 
-The file contains **`110,696+` nodes across the 4 main product pages alone** (`76,566` on `1416:1380`, `20,647` on `10936:3335`, `8,611` on `1416:1381`, `4,872` on `1:3`). Blindly bulk-mutating every legacy frame in one script would risk breaking existing overrides and layouts. Recommended phased pass:
-1. Delete empty `11764:50458` (`Page 103`) and split brand/print/hardware pages into a separate Figma file.
-2. Promote approved flows **one page at a time**: replace raw `#FF6B00` / `#F12323` / `#9F9DF3` fills with `02 · Semantic (Multi-Brand)` variable bindings, swap ad-hoc status pills for `StatusBadge` (`40000003:2584`), unify fonts (`Inter` for UI + `Poppins` for headings), and rename AI-prompt frame names in `10936:3335`.
-3. Remove legacy variable collections (`Focus GP - 1`, `Startup Pitch`, and the 41-variable AI-prompt collection) after confirming no active frames reference them.
+- **Renamed (`14` screens & component sets):**
+  - `11585:13385` → `APP · 00.01 · Splash Screen · Default`
+  - `11585:13172` → `APP · 01.01 · Home · Long Scroll Draft`
+  - `11820:5736` → `APP · 01.02 · Home · Extended Scroll`
+  - `11882:4756` → `APP · 01.03 · Home · Compact Scroll`
+  - `11820:23333` → `APP · 01.04 · Home · Default`
+  - `12105:17772` → `APP · 01.05 · Home · Notification Banner`
+  - `11820:24515` → `APP · 01.06 · Home · Vehicle Dropdown Overlay`
+  - `11985:6236` → `APP · 02.01 · Map View · Expanded`
+  - `12621:12162` → `APP · 04.01 · Wrong Parking · Receiver Notification` *(fixed typo `Notifcation`)*
+  - `11850:12395` → `APP · 05.01 · Sandbox · Android Compact`
+  - `11820:9654` → `Card / Feature Tile` · `11836:11934` → `Card / Quick Action`
+  - `11671:1530` → `Bottom Nav (Consumer 2025)` · `11836:12036` → `Banner / Emergency Alerts`
+- **Explicit `Consumer` Brand Mode set on `12` active mobile screens.**
+- **`522` live node fills bound to `02 · Semantic (Multi-Brand)`** (zero visual regression verified via screenshot of `11820:23333`):
+  - `bg/surface` (`#FFFFFF`): `191` · `text/primary` (`#1C1B1F`): `135` · `action/primary/bg` (`#FF6B00`): `82` · `text/secondary` (`#4B5563`): `72` · `bg/canvas` (`#F6F6F6`): `28` · `status/full/fg` (`#D8394C`): `7` · `status/available/fg` (`#04875B`): `5` · `status/full/bg` (`#FFF2F2`): `2`
+- **Width / Height Misalignments Flagged (kept untouched pending owner review):**
+  - `11820:24515` (`Vehicle Dropdown Overlay`): `368px` (`+8px` wider than standard `360px`)
+  - `11582:12746` (`Ver 1 Consumer Homescreen`): `390px` iOS width vs `360px` Android Compact
+  - `11850:12395` (`Sandbox · Android Compact`): `792px` (`-8px` shorter than `800px`)
+  - `11820:5736` (`Home · Extended Scroll`): `1965px` tall scroll canvas
+
+## 5. Remaining Pages (Next Passes)
+
+- **`1:3`** — Commercial Dashboard Final (`4,872` nodes — set `Commercial` mode `#F12323` & bind fills)
+- **`10936:3335`** — Residential Solution Mobile App (`20,647` nodes — set `Residential` mode `#6E56CF`, rename AI-prompt frames, bind fills)
+- Delete empty `11764:50458` (`Page 103`), split Brand/Print/Hardware pages into a second Figma file, and retire legacy variable collections (`Focus GP - 1`, `Startup Pitch`, 41-var AI-prompt collection) after checking references.
