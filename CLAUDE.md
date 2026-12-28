@@ -58,8 +58,9 @@ This file gives Claude (and any AI assistant) complete context and strict operat
 
 ## 3. Where Everything Lives
 
+- **Self-healing Error Ledger (CHECK & UPDATE ON EVERY ERROR):** `ERRORS.md`
 - Full Playbook reference (all rules, 6 Story Types A–F, weights matrix, 7-rung Evidence Ladder, 20-min interview flow, 17-item checklist): `case-study/00-playbook-reference.md`
-- MaxPark Figma plan: `docs/01-figma-reorganization-plan.md`
+- MaxPark Figma plan & live audit/fixes: `docs/01-figma-reorganization-plan.md`, `docs/06-figma-live-audit.md`, `docs/07-figma-variables-and-fixes.md`
 - MaxPark Design System & tokens: `docs/02-design-system-spec.md`
 - MaxPark User Flows & edge cases: `docs/03-user-flows-and-edge-cases.md`
 - MaxPark Research & Competitor Analysis: `docs/04-research-and-competitor-analysis.md`
@@ -72,8 +73,9 @@ This file gives Claude (and any AI assistant) complete context and strict operat
 
 ---
 
-## 4. When Working on MaxPark or Any Portfolio Project
+## 4. Mandatory Operating Rules for Every Future Task
 
-- Always check `case-study/00-playbook-reference.md` before drafting or editing a case study.
+- **Project Organization:** Whenever asked about *any* portfolio project (`MaxPark`, `SocioSports`, `Medispa` / `Medispine`, `CloudZenia`, `Clinic Pix`, `BoostInOrbit`, etc.), ALWAYS organize it using `case-study/00-playbook-reference.md` + `case-study/portfolio-project-mapping.md` and pull verified details from existing `.md` files before drafting.
+- **Auto-Fix & Error Logging (`ERRORS.md`):** Whenever any error occurs during processing, immediately look up the matching error in `ERRORS.md` and apply its verified fix automatically. Whenever a **new** error is encountered and solved, append it to `ERRORS.md` with symptom, root cause, and instant auto-fix.
 - Run the **17-item checklist** at the bottom of `case-study/00-playbook-reference.md` before marking a case study ready to publish.
-- When editing Figma via MCP (once access is granted), inspect actual nodes first, duplicate a backup page/file before renaming or archiving, and never delete deprecated frames — move them to `99 · Archive`.
+- When editing Figma via MCP, inspect actual nodes first, duplicate/archive before deleting, and never hallucinate node IDs or metrics.

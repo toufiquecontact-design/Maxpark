@@ -13,6 +13,7 @@ maxpark/
 ├── .gitignore
 ├── README.md
 ├── CLAUDE.md                                  # Claude Code master context, rules & playbook guide
+├── ERRORS.md                                  # Self-healing Error & Fix Ledger (auto-lookup & auto-log)
 ├── docs/
 │   ├── 01-figma-reorganization-plan.md        # Page skeleton, layer naming, cleanup order
 │   ├── 02-design-system-spec.md               # 3-tier tokens, semantic parking statuses, components

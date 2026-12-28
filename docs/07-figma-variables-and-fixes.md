@@ -96,3 +96,19 @@
 ## 8. Remaining Optional Hygiene
 
 - Delete empty `11764:50458` (`Page 103`), split Brand/Print/Hardware pages into a second Figma file, and retire legacy variable collections (`Focus GP - 1`, `Startup Pitch`, 41-var AI-prompt collection) after checking references.
+
+---
+
+## 9. Consumer Mobile Component Sets Built (2026-12-28) ✅
+
+Built sequentially on dedicated design-system pages, pinned to `Consumer` mode (`40000003:1`, `#FF6B00`), bound to `02 · Semantic (Multi-Brand)`, and visually verified via `get_screenshot`:
+
+1. **`2703:371` (`↳ Icon`) — `Icon` Component Set (`40000014:2460`)**
+   - **10 variants** (`24×24` SVG outline vectors via `createNodeFromSvg`): `Home`, `Search`, `Booking`, `QRPass`, `Car`, `Gate`, `Location`, `Alert`, `Wallet`, `ChevronRight`
+   - All vector strokes/fills bound to `text/primary` (`VariableID:40000003:2494`)
+2. **`2703:352` (`↳ Button`) — `Button` Component Set (`40000015:2466`)**
+   - **24 variants** (`Variant=Primary | Secondary | Outline | Ghost` × `Size=Large (48px) | Medium (40px)` × `State=Default | Pressed | Disabled`)
+   - Exposes `Label` text component property; fills, strokes, text colors, and `radius/md` bound to semantic tokens
+3. **`2703:376` (`↳ Card`) — `ParkingSlotCard` Component Set (`40000016:2479`)**
+   - **4 variants** (`Status=Available | Filling fast | Full | Gate offline`, `358px` mobile card width)
+   - Composes live instances of `StatusBadge` (`40000003:2584`) and `Button` (`40000015:2466`), with `bg/surface`, `border/subtle`, `text/*`, `spacing/*`, and `radius/lg` bound to semantic tokens
