@@ -127,3 +127,15 @@ Built sequentially on dedicated design-system pages, pinned to `Consumer` mode (
 8. **`2703:394` (`↳ Drawer`) — `BottomSheet` Component Set (`40000022:2451`)**
    - **3 variants** (`Variant=BookingConfirm | FilterParking | GateAlert`, `390px` width, `24px` top radius)
    - Includes drag handle, header/description, summary pill, and full-width `Large` `Button` CTA
+
+---
+
+## 10. Full Token Binding Pass — Typography, Shadows, Strokes, Radii & Spacing (2026-12-28) ✅
+
+- **Typography Styles Created (`11` `Inter` TextStyles):** `Display / Hero` (28/34 Bold), `Heading / H1` (22/28 Bold), `Heading / H2` (18/24 Bold), `Heading / H3` (16/22 Semi Bold), `Body / Large` (16/24), `Body / Default` (14/20), `Body / Small` (12/16), `Label / Button Lg` (16/20 Semi Bold), `Label / Button Md` (14/18 Semi Bold), `Label / Caption` (11/14 Medium), `Metric / Price` (20/24 Bold).
+- **Shadow Effect Styles Created (`4` EffectStyles):** `Shadow / Card`, `Shadow / Elevated`, `Shadow / Sheet`, `Shadow / Focus Ring`.
+- **Component Sets Bound:** `Button` (`72` bindings), `ParkingSlotCard` + `QRGatePassCard` (`115` bindings), `InputField` (`48` bindings incl. `Shadow / Focus Ring`), `MobileHeader` (`27` bindings), `BottomNav` (`65` bindings), `BottomSheet` (`66` bindings).
+- **Product Pages Bound (Strokes, Radii, Spacing, Shadows):**
+  - `1416:1381` (`Consumer MaxPark Mobile 2025`): `195` strokes · `166` radii · `461` spacing · `68` shadows
+  - `1:3` (`Commercial Dashboard Final`): `42` strokes · `13` radii · `405` spacing · `75` shadows
+  - `10936:3335` (`Residential Solution Mobile App`): `30` strokes · `53` radii · `281` spacing · `218` shadows
