@@ -1,0 +1,57 @@
+name: Portfolio & Figma 12h Sync
+
+on:
+  schedule:
+    # 9:00 AM & 9:00 PM IST (Asia/Kolkata = UTC+5:30)
+    - cron: "30 3,15 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  detect-changes:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Check Figma version & state hash
+        id: check
+        env:
+          FIGMA_ACCESS_TOKEN: ${{ secrets.FIGMA_ACCESS_TOKEN }}
+        run: |
+          if [ ! -f scripts/portfolio_sync.py ]; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+            echo "Skipping: scripts/portfolio_sync.py not present."
+            exit 0
+          fi
+          python3 scripts/portfolio_sync.py --manifest portfolio-manifest.json --state .portfolio-sync-state.json --write-state > sync-report.json
+          cat sync-report.json
+          CHANGED=$(python3 -c "import json; print(str(json.load(open('sync-report.json'))['has_meaningful_changes']).lower())")
+          echo "changed=${CHANGED}" >> "$GITHUB_OUTPUT"
+
+      - name: Open PR only when meaningful changes exist
+        if: steps.check.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          BRANCH="chore/figma-sync-$(date -u +%Y%m%d-%H%M)"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -b "$BRANCH"
+          git add .portfolio-sync-state.json
+          git diff --cached --quiet && exit 0
+          git commit -m "chore(figma): sync verified Figma version state"
+          git push -u origin "$BRANCH"
+          gh pr create \
+            --base main \
+            --head "$BRANCH" \
+            --title "chore(figma): verified Figma design change detected" \
+            --body "Automated 12-hour check detected a real Figma version/lastModified hash change.\n\nNo artificial commits or duplicate content were generated."
