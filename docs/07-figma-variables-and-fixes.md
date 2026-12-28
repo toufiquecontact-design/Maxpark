@@ -112,3 +112,18 @@ Built sequentially on dedicated design-system pages, pinned to `Consumer` mode (
 3. **`2703:376` (`↳ Card`) — `ParkingSlotCard` Component Set (`40000016:2479`)**
    - **4 variants** (`Status=Available | Filling fast | Full | Gate offline`, `358px` mobile card width)
    - Composes live instances of `StatusBadge` (`40000003:2584`) and `Button` (`40000015:2466`), with `bg/surface`, `border/subtle`, `text/*`, `spacing/*`, and `radius/lg` bound to semantic tokens
+4. **`2703:413` (`↳ Text Input`) — `InputField` Component Set (`40000017:2460`)**
+   - **8 variants** (`Type=Text | Search` × `State=Default | Focused | Error | Disabled`, `358px` width)
+   - Composes `Search` icon instances (`40000014:2460`), focus ring (`border/focus`), error state (`status/full/fg`), and `radius/md`
+5. **`2703:391` (`↳ Top Bar`) — `MobileHeader` Component Set (`40000018:2446`)**
+   - **3 variants** (`Variant=HomeLocation | InnerBack | SearchHeader`, `390px` width)
+   - Composes `Location`, `Alert`, and `Search` icon instances with semantic surface and border tokens
+6. **`2703:388` (`↳ Navigation`) — `BottomNav` Component Set (`40000019:2558`)**
+   - **5 variants** (`ActiveTab=Home | Search | Bookings | Pass | Wallet`, `390×68px`)
+   - Composes 5 `Icon` instances per bar with active `action/primary/bg` (`#FF6B00`) and inactive `text/muted`
+7. **`2703:376` (`↳ Card`) — `QRGatePassCard` Component Set (`40000021:2521`)**
+   - **3 variants** (`State=Reserved | GateOffline | Overstay`, `358px` width)
+   - Composes `StatusBadge`, vector QR code (`createNodeFromSvg`), and `Button` CTA (including offline backup PIN fallback)
+8. **`2703:394` (`↳ Drawer`) — `BottomSheet` Component Set (`40000022:2451`)**
+   - **3 variants** (`Variant=BookingConfirm | FilterParking | GateAlert`, `390px` width, `24px` top radius)
+   - Includes drag handle, header/description, summary pill, and full-width `Large` `Button` CTA
