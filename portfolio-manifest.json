@@ -1,0 +1,46 @@
+{
+  "owner": "toufiquecontact-design",
+  "profile_repo": "toufiquecontact-design",
+  "timezone": "Asia/Kolkata",
+  "schedule_cron_utc": "30 3,15 * * *",
+  "schedule_label": "Every 12 hours (9:00 AM & 9:00 PM IST)",
+  "guardrails": {
+    "pr_only": true,
+    "no_fake_commits": true,
+    "require_state_hash_change": true,
+    "never_commit_secrets": true
+  },
+  "repositories": [
+    {
+      "name": "Maxpark",
+      "category": "Design System & Product Architecture",
+      "platforms": ["Mobile App (iOS/Android)", "Commercial Web Dashboard", "Admin Panel", "Residential App/Web"],
+      "figma": {
+        "file_key": "BTSDiMUyeNvDvPndw8l4pZ",
+        "file_name": "MaxPark-App_Web---Partial-file-saved-24-12-2026",
+        "primary_node_id": "1416:1380",
+        "last_verified_page_count": 104,
+        "last_verified_at": "2026-12-28T03:25:00Z",
+        "collections": {
+          "primitives": "VariableCollectionId:40000003:2418",
+          "semantic_multibrand": "VariableCollectionId:40000003:2482"
+        }
+      },
+      "min_readme_lines": 30
+    },
+    {
+      "name": "Tallybridge-",
+      "category": "White-Label Fintech Design System & Web Workbench",
+      "platforms": ["React", "Vite", "TypeScript", "Remotion", "Mobile Banking"],
+      "figma": null,
+      "min_readme_lines": 30
+    },
+    {
+      "name": "Toufique-Portfolio",
+      "category": "Personal Portfolio Repository",
+      "platforms": ["Web"],
+      "figma": null,
+      "min_readme_lines": 20
+    }
+  ]
+}
